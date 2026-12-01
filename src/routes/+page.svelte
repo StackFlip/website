@@ -10,28 +10,6 @@
 	];
 </script>
 
-<svelte:head>
-	<title>StackFlip — software, flipped</title>
-	<meta
-		name="description"
-		content="StackFlip takes good software and makes it run somewhere new. Home of Voyager7."
-	/>
-	<meta property="og:type" content="website" />
-	<meta property="og:site_name" content="StackFlip" />
-	<meta property="og:title" content="StackFlip — software, flipped" />
-	<meta
-		property="og:description"
-		content="We take good software and make it run somewhere new. Home of Voyager7."
-	/>
-	<meta property="og:url" content="https://stackflip.dev" />
-	<meta name="twitter:card" content="summary" />
-	<meta name="twitter:title" content="StackFlip — software, flipped" />
-	<meta
-		name="twitter:description"
-		content="We take good software and make it run somewhere new. Home of Voyager7."
-	/>
-</svelte:head>
-
 <div class="isolate flex min-h-dvh flex-col">
 	<header class="pt-8 sm:pt-10">
 		<div class="mx-auto flex max-w-3xl items-center justify-between gap-4 px-6">
