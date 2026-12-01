@@ -5,7 +5,7 @@
 </h1>
 
 <p align="center">
-  Source code for <a href="https://stackflip.dev">stackflip.dev</a> — software, flipped.
+  Source code for <a href="https://stackflip.dev">stackflip.dev</a>: software, flipped.
 </p>
 
 ## Local Development
