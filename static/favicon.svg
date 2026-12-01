@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+	<style>
+		.bg { fill: #FFE3EE; }
+		.b1 { fill: #FF9FC8; }
+		.b2 { fill: #FF68A8; }
+		.b3 { fill: #DB1F76; }
+		@media (prefers-color-scheme: dark) {
+			.bg { fill: #180A12; }
+			.b1 { fill: #B83A75; }
+			.b2 { fill: #F0609F; }
+			.b3 { fill: #FFB8D6; }
+		}
+	</style>
+	<rect class="bg" width="512" height="512" rx="112" />
+	<rect class="b1" x="96" y="342" width="320" height="66" rx="33" />
+	<rect class="b2" x="110" y="262" width="292" height="66" rx="33" />
+	<g transform="rotate(-24 262 150)">
+		<rect class="b3" x="126" y="117" width="272" height="66" rx="33" />
+	</g>
+</svg>
