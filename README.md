@@ -10,11 +10,11 @@
 
 ## Local Development
 
-Built with [SvelteKit](https://svelte.dev/docs/kit) (`@sveltejs/adapter-static`) and [Tailwind CSS](https://tailwindcss.com).
+Built with [SvelteKit](https://svelte.dev/docs/kit) (`@sveltejs/adapter-static`), [Tailwind CSS](https://tailwindcss.com), and [Bun](https://bun.sh).
 
 ```bash
-npm install
-npm run dev
+bun install
+bun run dev
 ```
 
 Open [http://localhost:5173](http://localhost:5173) to view the site.
@@ -22,9 +22,9 @@ Open [http://localhost:5173](http://localhost:5173) to view the site.
 ## Production Build
 
 ```bash
-npm run check
-npm run build
-npm run preview
+bun run check
+bun run build
+bun run preview
 ```
 
 Static output is written to `build/` and deployed automatically to GitHub Pages on pushes to `main` via `.github/workflows/pages.yml`.
